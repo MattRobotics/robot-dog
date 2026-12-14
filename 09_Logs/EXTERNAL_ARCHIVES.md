@@ -82,7 +82,7 @@ notice) name these branches as they were; they are unchanged and are read togeth
 | Raw evidence roots of the dev.2/dev.3 audits (named inside the two audits) | the two delta audits | Operator workstation. `EXTERNAL_ARCHIVE_PENDING_VERIFICATION` |
 | M0.4 P2 execution report and 2026-10-03 layout migration records | [`2026-10-03_M0_4_P2_PREPARED`](Development_Log/2026-10-03_M0_4_P2_PREPARED.md) (prepared, not executed at that date) | Execution report not on `main`. `EXTERNAL_ARCHIVE_PENDING_VERIFICATION` |
 | Non-public encrypted archive (section 1) | this document | Owner-reported complete; R1 PASS, R2 208/208 PASS; contents beyond "Git histories and original commits" are not described here |
-| Research repository `MattRobotics/xgolite-low-level-reconstruction` | ADR-004, PR-2 log | Separate repository; read-only provenance reference. Nothing imported |
+| Research repository `MattRobotics/xgolite-low-level-reconstruction` | ADR-004, PR-2 log | Separate repository; read-only provenance reference. Nothing imported. 2026-12-14: retirement proposed; before any removal its full history is kept in a verified non-public archive, and the 5 references in `Validation_Reports/Motion_Recovery_2026-10-12/xgo_reference_provenance.json` were re-checked (SHA-256 match). The URLs in that file are historical evidence and stay unchanged |
 
 ## 5. XGO material and public exposure
 
