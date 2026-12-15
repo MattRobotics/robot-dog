@@ -414,7 +414,7 @@ that purpose.
 | `05_Firmware/ST3215_Bench_Tools/` | frozen qualification tools |
 | `06_Software/Matdog_Core/` | robot-specific configuration, calibration, geometry, kinematics, and host tools |
 | `09_Logs/` | evidence, decisions, chronological records, and historical archives |
-| `MattRobotics/norma-core` | upstream/reference repository only; no active MATDOG ownership |
+| `MattRobotics/norma-core` | upstream/reference fork only; no active MATDOG ownership. Retirement proposed on 2026-12-14. MATDOG-relevant commits are kept as bundles in [`09_Logs/Historical/NormaCore_MATDOG_Archive/`](../../09_Logs/Historical/NormaCore_MATDOG_Archive/README.md); unbundling them needs the fork history (see [`EXTERNAL_ARCHIVES.md`](../../09_Logs/EXTERNAL_ARCHIVES.md)) |
 
 ## Superseded architecture
 

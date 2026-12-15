@@ -1,5 +1,20 @@
 # MATDOG / NormaCore Upstream Contract
 
+> ## ⚠️ HISTORICAL / SUPERSEDED — not for operational use (annotated 2026-12-14)
+>
+> This contract was written for the **Station-mediated** architecture. It never reached a validated
+> baseline (every row of *Current Baseline* below stayed `Pending`) and it is **not** a current procedure.
+>
+> - The **ESP32-S3 coprocessor** owns the ST3215 bus; MATDOG has no runtime dependency on NormaCore.
+> - `MattRobotics/norma-core` is a reference fork only, and its **retirement is proposed**
+>   (repository consolidation of 2026-12-14). Its MATDOG-relevant commits are kept as bundles in the
+>   [historical archive](../../09_Logs/Historical/NormaCore_MATDOG_Archive/README.md); unbundling them
+>   needs the fork history, recorded in [EXTERNAL_ARCHIVES.md](../../09_Logs/EXTERNAL_ARCHIVES.md).
+> - Do not follow the *Controlled Update Procedure* below.
+>
+> Current: [ARCHITECTURE.md](ARCHITECTURE.md) ·
+> [Station scripts notice](../../06_Software/Matdog_Core/STATION_SCRIPTS_HISTORICAL.md)
+
 ## Objective
 
 MATDOG must absorb useful NormaCore updates without copying or modifying the official ST3215 driver unnecessarily.
