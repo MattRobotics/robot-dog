@@ -6,7 +6,8 @@
 > «riferimento operativo canonico» qui sotto valevano allora e **non valgono più**.
 >
 > - Il bus ST3215 è oggi gestito dal **coprocessore ESP32-S3**, non da Station.
-> - Il checkout locale `~/norma-core` non è più un prerequisito di MATDOG; il fork
+> - Il checkout locale `~/norma-core` non è più un prerequisito operativo di MATDOG (serve solo
+>   a 3 file di test storici di calibrazione, indicati nel documento citato qui sotto); il fork
 >   `MattRobotics/norma-core` è solo di riferimento e ne è **proposta la dismissione**
 >   (consolidamento dei repository del 2026-12-14).
 > - Gli script Station citati sono elencati in

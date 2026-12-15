@@ -7,8 +7,9 @@
 >
 > - The **ESP32-S3 coprocessor** owns the ST3215 bus; MATDOG has no runtime dependency on NormaCore.
 > - `MattRobotics/norma-core` is a reference fork only, and its **retirement is proposed**
->   (repository consolidation of 2026-12-14). Its MATDOG-relevant history is preserved in the
->   [historical archive](../../09_Logs/Historical/NormaCore_MATDOG_Archive/README.md).
+>   (repository consolidation of 2026-12-14). Its MATDOG-relevant commits are kept as bundles in the
+>   [historical archive](../../09_Logs/Historical/NormaCore_MATDOG_Archive/README.md); unbundling them
+>   needs the fork history, recorded in [EXTERNAL_ARCHIVES.md](../../09_Logs/EXTERNAL_ARCHIVES.md).
 > - Do not follow the *Controlled Update Procedure* below.
 >
 > Current: [ARCHITECTURE.md](ARCHITECTURE.md) ·
