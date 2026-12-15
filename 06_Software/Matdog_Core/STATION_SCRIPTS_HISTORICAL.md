@@ -7,8 +7,9 @@ The ten scripts below belong to the **Station-mediated** phase, when NormaCore S
 ST3215 serial bus. The ESP32-S3 coprocessor now owns the bus (see
 [ARCHITECTURE.md](../../01_Docs/02_Architecture/ARCHITECTURE.md)), so none of them is part of a
 current procedure. They import NormaCore from a local checkout in `~/norma-core`
-(`NORMACORE = Path.home() / "norma-core"`). That checkout is **no longer a prerequisite** of MATDOG,
-and the `MattRobotics/norma-core` fork is proposed for retirement.
+(`NORMACORE = Path.home() / "norma-core"`). That checkout is **no longer an operational
+prerequisite** of MATDOG: only three historical test files still depend on it (see below). The
+`MattRobotics/norma-core` fork is proposed for retirement.
 
 | Script | Station use | Callers and tests in this repository |
 |---|---|---|
