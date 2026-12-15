@@ -1,6 +1,6 @@
 # MATDOG — NormaCore Station: riferimento canonico
 
-> ## ⚠️ DOCUMENTO STORICO / SUPERATO — non per uso operativo (annotazione del 2026-12-14)
+> ## ⚠️ DOCUMENTO STORICO / SUPERATO — non per uso operativo (annotazione del 2026-12-14, aggiornata il 2026-12-15)
 >
 > Descrive la fase **mediata da NormaCore Station** (validazione del 2026-07-21). Le parole
 > «riferimento operativo canonico» qui sotto valevano allora e **non valgono più**.
@@ -8,8 +8,8 @@
 > - Il bus ST3215 è oggi gestito dal **coprocessore ESP32-S3**, non da Station.
 > - Il checkout locale `~/norma-core` non è più un prerequisito operativo di MATDOG (serve solo
 >   a 3 file di test storici di calibrazione, indicati nel documento citato qui sotto); il fork
->   `MattRobotics/norma-core` è solo di riferimento e ne è **proposta la dismissione**
->   (consolidamento dei repository del 2026-12-14).
+>   `MattRobotics/norma-core`, solo di riferimento, è stato **dismesso** il 2026-12-15
+>   (archiviato e poi cancellato da GitHub; consolidamento dei repository).
 > - Gli script Station citati sono elencati in
 >   [STATION_SCRIPTS_HISTORICAL.md](../STATION_SCRIPTS_HISTORICAL.md).
 >
